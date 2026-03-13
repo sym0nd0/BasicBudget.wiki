@@ -108,6 +108,6 @@ Welcome to the BasicBudget wiki. BasicBudget is a self-hosted, multi-user person
 ---
 
 <p>
-  <span style="float:right;">[[Features Overview]] →</span>
+  <span style="float:right;">[[Introduction]] →</span>
 </p>
 <div style="clear:both;"></div>
